@@ -1,5 +1,11 @@
 # @mirasen/chessboard
 
+## 1.5.6
+
+### Patch Changes
+
+- 083841a: dependabot: dependency updates for PR #174
+
 ## 1.5.5
 
 ### Patch Changes
