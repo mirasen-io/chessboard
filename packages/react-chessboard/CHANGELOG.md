@@ -1,5 +1,13 @@
 # @mirasen/react-chessboard
 
+## 2.0.4
+
+### Patch Changes
+
+- 083841a: dependabot: dependency updates for PR #174
+- Updated dependencies [083841a]
+  - @mirasen/chessboard@1.5.6
+
 ## 2.0.3
 
 ### Patch Changes
