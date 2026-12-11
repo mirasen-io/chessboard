@@ -94,7 +94,7 @@
 		"node": ">=22"
 	},
 	"dependencies": {
-		"@ktarmyshov/assert": "^0.1.16",
+		"@ktarmyshov/assert": "^0.1.17",
 		"es-toolkit": "^1.53.2",
 		"type-fest": "^6.0.3"
 	},
