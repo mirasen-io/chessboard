@@ -80,12 +80,12 @@
 		"!benchmarks"
 	],
 	"devDependencies": {
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"@vitest/coverage-v8": "^5.1.2",
 		"chess.js": "^1.4.0",
-		"jsdom": "^31.0.1",
+		"jsdom": "^31.3.0",
 		"publint": "^0.3.25",
-		"rimraf": "^6.1.4",
+		"rimraf": "^6.1.5",
 		"serve": "^14.2.8",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.0"
@@ -95,7 +95,7 @@
 	},
 	"dependencies": {
 		"@ktarmyshov/assert": "^0.1.17",
-		"es-toolkit": "^1.53.2",
+		"es-toolkit": "^1.54.0",
 		"type-fest": "^6.0.3"
 	},
 	"peerDependencies": {
